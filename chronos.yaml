@@ -1,16 +1,19 @@
-"package_update": true
+#cloud-config
+"package_update": true
 "packages":
 - "git"
 - "htop"
 - "vim"
+- "lighttpd"
+- "ufw"
 "users":
 - "groups": "sudo"
-  "name": "dev-admin"
+  "name": "chronos"
   "shell": "/bin/bash"
   "ssh_authorized_keys":
-  - "ssh-ed25519 AAAAC3Nza..."
+  - "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAUVoLmWns8R4fvhVGp25snD3joNM4jrD4Prm6BImJ5Q sparkles@katie.alt.getconfigured.org"
   "sudo":
   - "ALL=(ALL) NOPASSWD:ALL"
 "write_files":
-- "content": "Welcome to the dev-admin server!"
+- "content": "Welcome to the chronos server!"
   "path": "/etc/motd"

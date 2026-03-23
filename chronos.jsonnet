@@ -20,10 +20,14 @@ local cloudConfig(name, packages=[], sshKey="") = {
 
 // Generate the final object
 local myConfig = cloudConfig(
-  name='dev-admin',
-  packages=['git', 'htop', 'vim'],
-  sshKey='ssh-ed25519 AAAAC3Nza...'
+  name='chronos',
+  packages=['git', 
+            'htop', 
+            'vim', 
+            'lighttpd', 
+            'ufw'],
+  sshKey='ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAUVoLmWns8R4fvhVGp25snD3joNM4jrD4Prm6BImJ5Q sparkles@katie.alt.getconfigured.org'
 );
 
 // Output as YAML
-std.manifestYamlDoc(myConfig)
+'#cloud-config\n\r' + std.manifestYamlDoc(myConfig)

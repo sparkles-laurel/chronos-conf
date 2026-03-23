@@ -1,0 +1,16 @@
+"package_update": true
+"packages":
+- "git"
+- "htop"
+- "vim"
+"users":
+- "groups": "sudo"
+  "name": "dev-admin"
+  "shell": "/bin/bash"
+  "ssh_authorized_keys":
+  - "ssh-ed25519 AAAAC3Nza..."
+  "sudo":
+  - "ALL=(ALL) NOPASSWD:ALL"
+"write_files":
+- "content": "Welcome to the dev-admin server!"
+  "path": "/etc/motd"
